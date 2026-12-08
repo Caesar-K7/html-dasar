@@ -1,0 +1,19 @@
+body{
+    margin: 1cm 2cm;
+}
+
+h1{
+    background-color: #f8961e;
+    width: fit-content;
+    padding: 15px;
+}
+
+h3{
+    background-color: #f9c74f;
+    width: fit-content;
+}
+
+p{
+    font-size: 18px;
+    text-align: justify;
+}
